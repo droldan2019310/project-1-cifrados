@@ -1,0 +1,7 @@
+# CTF One Piece - Symmetric Cipher
+# Estudiante: Davis Roldan | Carné: 22672
+
+FLAG_LUFFY  (XOR)      = FLAG_b7556ff6c596d43eadafba06127867d1
+FLAG_ZORO   (RC4)      = FLAG_165c0ea9e7ebd42d99a4c2d88b278b4c
+FLAG_USOPP  (Custom)   = FLAG_5744122263d951df817cbe530679c366
+FLAG_NAMI   (ChaCha20) = FLAG_046b72c66674d5abdd4be5a2f6c25a6c

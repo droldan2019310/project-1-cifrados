@@ -1,0 +1,20 @@
+# CTF One Piece - Poneglyphs Extraídos
+# Estudiante: Davis Roldan | Carné: 22672
+
+=== LUFFY (Reto 1 - XOR) ===
+By the time the Straw Hat Pirates arrived at Fish-Man Island, its Road Poneglyph had been removed.
+
+=== ZORO (Reto 2 - RC4) ===
+After arriving at the Sea Forest, Robin read the lone Poneglyph there and
+
+=== USOPP (Reto 3 - Cifrado Personalizado) ===
+discovered that it was engraved with an apology letter from a man known as Joy Boy to Poseidon.
+
+=== NAMI (Reto 4 - ChaCha20) ===
+he told Robin the story handed down through
+
+=== TEXTO COMPLETO (concatenado) ===
+By the time the Straw Hat Pirates arrived at Fish-Man Island, its Road Poneglyph had been removed.
+After arriving at the Sea Forest, Robin read the lone Poneglyph there and
+discovered that it was engraved with an apology letter from a man known as Joy Boy to Poseidon.
+he told Robin the story handed down through
